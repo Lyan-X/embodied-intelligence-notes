@@ -1,0 +1,19 @@
+---
+title: "具身智能研究笔记"
+subtitle: "Personal Research Blog"
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+---
+
+::: {.research-intro}
+我在这里记录学习具身智能和机器人学习时形成的问题、理解与修正。文章从具体论文和实现出发，保留尚待验证的判断。
+:::
+
+订阅 [RSS](index.xml)。
+
+## 近期文章

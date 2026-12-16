@@ -1,0 +1,14 @@
+---
+title: "论文笔记"
+description: "从论文与源码理解模型机制"
+toc: false
+listing:
+  contents: "posts/*/index.qmd"
+  include:
+    category: Paper Notes
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+这里整理方法细节、实现路径与实验结果，区分论文结论和我的理解。

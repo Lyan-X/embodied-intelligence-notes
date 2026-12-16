@@ -1,0 +1,14 @@
+---
+title: "研究思考"
+description: "关于机器人智能体与动作策略的思考"
+toc: false
+listing:
+  contents: "posts/*/index.qmd"
+  include:
+    category: Thoughts
+  sort: "date desc"
+  type: default
+  categories: true
+---
+
+这里记录问题如何形成，以及我如何根据论文和反例修正理解。

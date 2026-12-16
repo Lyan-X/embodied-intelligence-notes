@@ -1,0 +1,41 @@
+/*-- scss:defaults --*/
+$primary: #245e70;
+$link-color: #226478;
+$font-family-sans-serif: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+
+/*-- scss:rules --*/
+body {
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+}
+main.content {
+  font-size: 1.04rem;
+}
+main.content > p, main.content > ul, main.content > ol {
+  max-width: 76ch;
+}
+.navbar {
+  border-bottom: 1px solid rgba(110, 128, 137, 0.25);
+}
+.research-intro {
+  border-left: 3px solid #37798a;
+  padding: 0.25rem 1.2rem;
+  margin: 1.25rem 0 2rem;
+}
+.quarto-title-meta {
+  font-size: 0.92rem;
+}
+.cell-output-display, .mermaid {
+  overflow-x: auto;
+}
+pre code {
+  letter-spacing: normal;
+}
+@media (max-width: 600px) {
+  main.content {
+    font-size: 1rem;
+  }
+  .mermaid svg {
+    min-width: 30rem;
+  }
+}
