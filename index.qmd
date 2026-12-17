@@ -1,19 +1,34 @@
 ---
-title: "具身智能研究笔记"
-subtitle: "Personal Research Blog"
+pagetitle: "具身智能研究笔记"
+page-layout: full
 toc: false
+anchor-sections: false
 listing:
+  id: home-listing
   contents: posts
   sort: "date desc"
-  type: default
-  categories: true
+  date-format: "YYYY-MM-DD"
+  template: templates/home-cards.ejs.md
+  categories: false
   feed: true
 ---
 
-::: {.research-intro}
-我在这里记录学习具身智能和机器人学习时形成的问题、理解与修正。文章从具体论文和实现出发，保留尚待验证的判断。
+::: {.home-page}
+```{=html}
+<header class="home-intro">
+  <p class="home-eyebrow"><span aria-hidden="true"></span> PERSONAL RESEARCH BLOG</p>
+  <h1>具身智能研究笔记</h1>
+  <p class="home-intro__description">我在这里记录学习具身智能和机器人学习时形成的问题、理解与修正。文章从具体论文和实现出发，保留尚待验证的判断。</p>
+</header>
+<div class="home-section-heading">
+  <h2 id="recent-articles">近期文章</h2>
+  <a class="home-feed" href="index.xml" aria-label="订阅 RSS">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="19" r="1.8" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    RSS 订阅
+  </a>
+</div>
+```
+
+::: {#home-listing}
 :::
-
-订阅 [RSS](index.xml)。
-
-## 近期文章
+:::

@@ -16,6 +16,8 @@ website:
   site-url: "https://lyan-x.github.io/embodied-intelligence-notes/"
   search: true
   navbar:
+    pinned: true
+    background: light
     left:
       - text: "首页"
         href: index.qmd
