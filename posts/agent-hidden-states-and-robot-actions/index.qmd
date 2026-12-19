@@ -80,6 +80,8 @@ flowchart TD
 
 [What Should a Planner Tell an Action Model?](https://arxiv.org/abs/2612.23105) 系统研究了上下文文本的内容、形式与训练条件。它提示我把显式文本当作认真设计的基线，尤其应区分策略已经能看到的信息和只有历史才提供的信息。[A²-MEAS](https://arxiv.org/abs/2611.09124) 将纠正语言、空间证据、执行历史和动作提案编码为 correction code，在动作生成过程中通过残差适配器调制动作专家的隐藏特征。它的纠正编码和训练监督有明确的输入与目标，信息路径也不同于直接读取某次工具返回后的 Agent 状态。哪条路径更适合当前任务，需要各自的对照验证。
 
+[RoboLive](https://arxiv.org/abs/2612.15093) 更直接地展示了另一种潜在空间接口。它用经过训练的小探针，从冻结 VLM 单次预填充的注意力图中读出当前动作块的目标像素，再利用深度得到三维目标。论文将动作组合、目标更新和控制循环分开运行。这里读出的是当前视觉场景的空间目标，ACAA 的受控问题则是工具返回或历史上下文能否帮助策略选择目标。两者都利用模型内部信号，监督方式、输出和评测协议各异，速度与成功率不能直接横向比较。
+
 ## 我会怎样继续判断
 
 我现在更关心三个可操作的问题。首先，在固定控制器和视觉监督的情况下，提供正确描述符、像素位置和真实位置各能消除多少失败？其次，若文本和结构化字段都已包含必要信息，隐藏状态是否还能在未见布局或未见历史条件下产生额外收益？最后，若要主张时延优势，能否按相同的观测、工具调用、重放和执行边界测量完整链路？
@@ -92,5 +94,6 @@ flowchart TD
 2. [第二阶段研究总结](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/a009a6d5c1bf97b101880a61d07bf25a789d4fad/research/stage2/REPORT.zh-CN.md)、[统计汇总](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/a009a6d5c1bf97b101880a61d07bf25a789d4fad/research/stage2/runs/stage2_closed_loop_summary_001.json)、[消融分析](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/a009a6d5c1bf97b101880a61d07bf25a789d4fad/research/stage2/ABLATION_STUDIES.md)与[逐局 Oracle 记录](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/a009a6d5c1bf97b101880a61d07bf25a789d4fad/research/stage2/runs/stage2_oracle_records_001.jsonl)。
 3. Dong et al., 2026. [ActMem](https://arxiv.org/abs/2611.25461)。Zhan et al., 2026. [Unified-RUA](https://arxiv.org/abs/2612.16356)。
 4. Liu et al., 2026. [What Should a Planner Tell an Action Model?](https://arxiv.org/abs/2612.23105)。Liang et al., 2026. [Toward the Era of Agentic Embodied Intelligence](https://arxiv.org/abs/2611.09124)。
+5. Li et al., 2026. [RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding](https://arxiv.org/abs/2612.15093)。
 
 相关阅读 [从 VLA 到 Robot-Use Agent](../from-vla-to-robot-use-agent/index.qmd)。
