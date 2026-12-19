@@ -2,7 +2,7 @@
 title: "RUA 是 System 2，VLA 是 System 1 吗？——关于机器人双系统架构的一些思考"
 description: "从一个快慢分工的直觉出发，用 GR00T N1 和 OpenRUA 检查它的边界。"
 date: 2026-12-17
-date-modified: 2026-12-17
+date-modified: 2026-12-19
 category: Thoughts
 categories: [Thoughts, RUA, VLA, "System 1", "System 2", "Robot Learning"]
 tags: [RUA, VLA, "System 1", "System 2", "Robot Learning"]
@@ -149,6 +149,8 @@ flowchart TD
 我还想继续问，高层在一次交互中获得的历史和反馈，有多少与下一段动作有关？如果只传递一句子指令，哪些信息足够，哪些可能丢失？回答这个问题，需要先明确任务和可比较的通信基线。本文没有实验来证明某种接口更好。
 
 这篇文章延续了 [从 VLA 到 Robot-Use Agent](../from-vla-to-robot-use-agent/index.qmd) 的问题。若想看学习式策略内部怎样使用中间特征，可以继续阅读 [VLA-Adapter 的 Bridge Attention](../understanding-vla-adapter-bridge-attention/index.qmd)。
+
+我在 [ACAA 的对照与失败边界](../agent-hidden-states-and-robot-actions/index.qmd)中进一步检查了工具返回后的隐藏状态、文本接口与动作执行之间的关系。
 
 ## References
 

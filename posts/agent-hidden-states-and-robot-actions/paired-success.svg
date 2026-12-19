@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 432" role="img" aria-labelledby="title desc">
+<title id="title">Task 0 工具条件下的成对成功数</title>
+<desc id="desc">四组接口在三个训练种子下的成功对数，分母均为 20。两个阶段的控制器不同。</desc>
+<!-- Source: ACAA a009a6d, research/stage2/runs/stage2_closed_loop_summary_001.json; clean, guard=true, task=0. -->
+<rect width="460" height="432" rx="12" fill="#f5f8fa"/>
+<g font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" fill="#233647">
+<rect x="38" y="15" width="13" height="13" rx="2" fill="#2d6583"/><text x="58" y="27" font-size="15">种子 7</text>
+<rect x="171" y="15" width="13" height="13" rx="2" fill="#567a62"/><text x="191" y="27" font-size="15">种子 19</text>
+<rect x="304" y="15" width="13" height="13" rx="2" fill="#89603b"/><text x="324" y="27" font-size="15">种子 31</text>
+<text x="25" y="53" font-size="17" font-weight="600">Stage 1 · 四层隐藏状态</text>
+<rect x="32" y="65" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="65" width="333" height="13" rx="3" fill="#2d6583"/><text x="372" y="77" font-size="14">18</text>
+<rect x="32" y="83" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="83" width="259" height="13" rx="3" fill="#567a62"/><text x="298" y="95" font-size="14">14</text>
+<rect x="32" y="101" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="101" width="185" height="13" rx="3" fill="#89603b"/><text x="224" y="113" font-size="14">10</text>
+<text x="25" y="144" font-size="17" font-weight="600">Stage 1 · 完整文本</text>
+<rect x="32" y="156" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="156" width="351.5" height="13" rx="3" fill="#2d6583"/><text x="390.5" y="168" font-size="14">19</text>
+<rect x="32" y="174" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="174" width="351.5" height="13" rx="3" fill="#567a62"/><text x="390.5" y="186" font-size="14">19</text>
+<rect x="32" y="192" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="192" width="296" height="13" rx="3" fill="#89603b"/><text x="335" y="204" font-size="14">16</text>
+<text x="25" y="235" font-size="17" font-weight="600">Stage 2 · 工具片段读出</text>
+<rect x="32" y="247" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="247" width="296" height="13" rx="3" fill="#2d6583"/><text x="335" y="259" font-size="14">16</text>
+<rect x="32" y="265" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="265" width="370" height="13" rx="3" fill="#567a62"/><text x="409" y="277" font-size="14">20</text>
+<rect x="32" y="283" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="283" width="333" height="13" rx="3" fill="#89603b"/><text x="372" y="295" font-size="14">18</text>
+<text x="25" y="326" font-size="17" font-weight="600">Stage 2 · 预训练文本读出</text>
+<rect x="32" y="338" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="338" width="296" height="13" rx="3" fill="#2d6583"/><text x="335" y="350" font-size="14">16</text>
+<rect x="32" y="356" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="356" width="370" height="13" rx="3" fill="#567a62"/><text x="409" y="368" font-size="14">20</text>
+<rect x="32" y="374" width="370" height="13" rx="3" fill="#e0e8ee"/><rect x="32" y="374" width="333" height="13" rx="3" fill="#89603b"/><text x="372" y="386" font-size="14">18</text>
+<text x="230" y="417" font-size="14" text-anchor="middle" fill="#506678">成功对数，每个种子共 20 对</text>
+</g></svg>
